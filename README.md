@@ -37,6 +37,8 @@ The seven diagnostic categories are:
 The dataset is not class-balanced, with melanocytic nevi representing the majority class.
 
 **Note:** The dataset images are not included in this repository. Refer to the original dataset source and its terms of use before downloading or using it.
+The dataset was obtained from Kaggle:
+https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000
 
 ## Models Compared
 
